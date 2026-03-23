@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Next Word Prediction using LSTM</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.10.0/dist/tf.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Next Word Prediction using LSTM</h1>
+<p>Upload any dataset (.txt) → Train → Enter 3 words → Predict next word</p>
+
+<textarea id="inputText" placeholder="Enter exactly 3 words"></textarea>
+
+<div class="controls">
+<button onclick="trainModel()">Train Model</button>
+<button onclick="predictNext()">Predict Next Word</button>
+<input type="file" id="fileInput" accept=".txt">
+</div>
+
+<h3>Prediction:</h3>
+<div id="predictionBox">---</div>
+
+<div class="status" id="statusBox"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
